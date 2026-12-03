@@ -43,7 +43,7 @@ else:
 ```
 
 ## Output :
-<img width="902" height="112" alt="image" src="https://github.com/user-attachments/assets/239878e2-10f9-4068-906c-1aa96321ca61" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/09320c7c-4024-41fe-a253-b8f9c386d7b9" />
 
 ## Result:
 The program is executed successfully.
